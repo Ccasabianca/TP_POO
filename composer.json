@@ -1,0 +1,15 @@
+{
+    "name": "ccasa/tp_poo",
+    "autoload": {
+        "psr-4": {
+            "CCasa\\TP_POO\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Ccasabianca",
+            "email": "107222996+Ccasabianca@users.noreply.github.com"
+        }
+    ],
+    "require": {}
+}
